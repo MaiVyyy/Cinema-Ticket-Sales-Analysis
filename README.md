@@ -3,8 +3,29 @@
 > Làm sạch và hợp nhất dữ liệu bán vé, khách hàng và danh mục phim của **tháng 5/2019** bằng Python, khám phá dữ liệu (EDA), rồi xây dựng **3 bảng điều khiển Tableau** để trả lời: *doanh thu hình thành khi nào, từ ai và từ phim nào, và rạp nên điều chỉnh gì.*
 
 ### [▶ Xem bảng điều khiển trên Tableau Public](https://public.tableau.com:9443/views/Cap1_17767981198370/HiuquphimKhngi?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+---
+
+## 📊 Tổng quan 3 bảng điều khiển
+
+Dự án gồm 3 dashboard, cung cấp góc nhìn về hiệu quả kinh doanh, hành vi khách hàng và hiệu suất phim.
+
+### 1. Hiệu quả vận hành bán vé (Sales & Operations)
+
+Phân tích doanh thu, số vé, số đơn hàng và xu hướng bán vé theo thời gian để nhận diện khung giờ kinh doanh trọng điểm.
 
 ![Bảng điều khiển vận hành bán vé](images/dashboard1_van_hanh_ban_ve.png)
+
+### 2. Hành vi khách hàng (Customer Behavior)
+
+Khám phá đặc điểm mua vé, tần suất giao dịch, giá trị đơn hàng và mức độ đóng góp doanh thu của từng nhóm khách hàng.
+
+![Bảng điều khiển hành vi khách hàng](images/dashboard2_hanh_vi_khach_hang.png)
+
+### 3. Hiệu suất phim (Movie Performance)
+
+Đánh giá doanh thu và số vé bán ra theo phim, thể loại nhằm nhận diện những bộ phim đóng góp lớn vào kết quả kinh doanh.
+
+![Bảng điều khiển hiệu suất phim](images/dashboard3_hieu_suat_phim.png)
 
 ## 📖 Mục lục
 
@@ -255,8 +276,6 @@ r_val = orders_eda["n_tickets"].corr(orders_eda["total"])
 
 ### 5.2 Giá trị khách hàng rất lệch
 
-![Hành vi khách hàng](images/dashboard2_hanh_vi_khach_hang.png)
-
 | Phân khúc theo số đơn | % số khách | % doanh thu |
 |---|---:|---:|
 | Mua một lần (1 đơn) | 62,08% | 19,18% |
@@ -284,8 +303,6 @@ r_val = orders_eda["n_tickets"].corr(orders_eda["total"])
 Thể loại giữ chân tốt nhất **không phải** thể loại có doanh thu cao nhất. Giới tính không cứng nhắc theo thể loại: kinh dị có 1.403 lượt nữ so với 1.051 lượt nam; hành động – khoa học viễn tưởng nữ chiếm 51,23%.
 
 ### 5.4 Mua theo cặp nhưng chọn ghế đơn; bán kèm gần như bỏ trống
-
-![Hiệu quả danh mục phim](images/dashboard3_danh_muc_phim.png)
 
 - Đơn 2 vé chiếm 58% (EDA) và 58,1% giao dịch là mua theo cặp, nhưng **ghế đơn áp đảo ghế đôi** ở mọi thể loại (hành động – khoa học viễn tưởng: 2.332 ghế đơn so với 184 ghế đôi; kinh dị: 2.190 so với 264). Khách đi hai người thường mua hai ghế đơn cạnh nhau.
 - Chỉ 0,62% đơn có bắp nước. Tỷ lệ bán kèm không đồng biến với doanh thu vé: nhóm *cuối tuần – trước 17h* có tỷ lệ bán kèm cao nhất, trong khi nhóm doanh thu cao nhất (ngày thường sau 17h) thấp hơn.
