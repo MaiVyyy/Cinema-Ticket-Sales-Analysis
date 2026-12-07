@@ -25,7 +25,7 @@ Khám phá đặc điểm mua vé, tần suất giao dịch, giá trị đơn h�
 
 Đánh giá doanh thu và số vé bán ra theo phim, thể loại nhằm nhận diện những bộ phim đóng góp lớn vào kết quả kinh doanh.
 
-![Bảng điều khiển hiệu suất phim](images/dashboard3_hieu_suat_phim.png)
+![Bảng điều khiển hiệu suất phim](images/dashboard3_danh_muc_phim.png)
 
 ## 📖 Mục lục
 
